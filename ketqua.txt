@@ -1,0 +1,22 @@
+MSSV: 2071020107
+H = 44
+K = 6
+M01 0.0 0.0% It dung
+M02 10.0 11.9% Binh thuong
+M03 44.0 52.4% Tai cao
+M04 84.0 100.0% Can bao tri
+M05 20.0 23.8% Can bao tri
+M06 LOI
+M07 LOI
+M08 LOI
+So dong hop le: 5
+So dong loi: 3
+Tong gio: 158.00
+Trung binh gio: 31.60
+May dung nhieu nhat: M04
+May dung it nhat: M01
+Tong so lan bao loi: 15
+Can bao tri: 2
+Tai cao: 1
+It dung: 1
+Binh thuong: 1
